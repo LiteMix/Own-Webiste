@@ -1,0 +1,84 @@
+footer { 
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column nowrap;
+    background: var(--white-color);
+    border-top: 1px solid var(--black-color);
+    width: 100%;
+  }
+  
+  .footer_h2 {
+    align-self: flex-start;
+    width: inherit;
+    text-align: start;
+    margin-bottom: 20px;
+  }
+  
+  .contact-with-me {
+    display: flex;
+    flex-flow: row wrap; /* теперь иконки могут переноситься */
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .h-c {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--black-color);
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+  }
+  
+  .h-c svg {
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .tg-contact:hover .telegram-icon,
+  .ig-contact:hover .instagram-icon,
+  .mail-contact:hover .mail-icon {
+    transform: translateY(-8px);
+  }
+  
+  .h-c:hover {
+    color: var(--blue-color, #0077ff);
+  }
+  
+  @media (max-width: 768px) {
+    .contact-with-me {
+      gap: 25px;
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    .h-c {
+      font-size: 14px;
+    }
+  
+    .h-c svg {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .contact-with-me {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .h-c {
+      font-size: 13px;
+    }
+  
+    .h-c svg {
+      width: 35px;
+      height: 35px;
+    }
+  }
+  

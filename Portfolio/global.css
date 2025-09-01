@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: 'Shahruz-s Font';
+    src: url(./fonts/Comfortaa-Medium.woff2) format(woff2);
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Shahruz-s Font';
+}
+
+main {
+    width: 100%;
+    margin-left: 18vw;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+/* Контент */
+section {
+    width: inherit;
+    padding: 25px;
+    border-bottom: 1px solid var(--black-color);
+}
+
+.nested-w-p {
+    display: flex;
+    flex-flow: column nowrap;
+    padding-left: 5px;
+    list-style: none;
+}
+
+:root {
+    /* COLORS */
+    --main-text-color: #333;
+    --black-color: #000;
+    --white-color: #FFF;
+    --red-color: red;
+    
+
+    /* BACKGROUNDS */
+    --bg-lightblue: rgb(29, 51, 252);
+    --bg-gray: #DCDCDC;
+
+
+    /* BORDERS */
+    --border-5: 5px;
+    --border-10: 10px;
+    --border-15: 15px;
+    --border-20: 20px;
+    --border-25: 25px;
+
+    /*  */
+}
+
+#warning::before {
+    content: '!';
+    height: 2px;
+    width: 2px;
+    color: var(--red-color);
+    margin-right: 5px;
+}
